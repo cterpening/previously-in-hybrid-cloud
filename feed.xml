@@ -1,0 +1,64 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+  <channel>
+    <title>Previously in Hybrid Cloud</title>
+    <link>https://previously-in-hybrid-cloud.mythicpenny7.chatgpt.site/</link>
+    <atom:link href="https://previously-in-hybrid-cloud.mythicpenny7.chatgpt.site/feed.xml" rel="self" type="application/rss+xml" />
+    <description>A short, independent briefing on hybrid, edge, and sovereign cloud infrastructure. Hear what can run locally, what still depends on a cloud region, and what to verify before you roll it out. Narration is AI-generated.</description>
+    <language>en-us</language>
+    <image>
+      <url>https://previously-in-hybrid-cloud.mythicpenny7.chatgpt.site/artwork/show-cover.jpg</url>
+      <title>Previously in Hybrid Cloud</title>
+      <link>https://previously-in-hybrid-cloud.mythicpenny7.chatgpt.site/</link>
+    </image>
+    <itunes:author>Previously in Hybrid Cloud</itunes:author>
+    <itunes:owner>
+      <itunes:name>Previously in Hybrid Cloud</itunes:name>
+      <itunes:email>PreviouslyInPodcasts@hotmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://previously-in-hybrid-cloud.mythicpenny7.chatgpt.site/artwork/show-cover.jpg" />
+    <itunes:category text="Technology" />
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Outposts DNS, small-site virtualization, and where AI runs</title>
+      <link>https://previously-in-hybrid-cloud.mythicpenny7.chatgpt.site/episodes/2026-12-12/</link>
+      <description>Local DNS endpoints on supported AWS Outposts, Nutanix’s announced small-site option, and a Red Hat preview for placing inference across clusters. December 1–12, 2026 coverage. AI-generated narration. Transcript and sources: https://previously-in-hybrid-cloud.mythicpenny7.chatgpt.site/episodes/2026-12-12/</description>
+      <guid isPermaLink="true">https://previously-in-hybrid-cloud.mythicpenny7.chatgpt.site/episodes/2026-12-12/</guid>
+      <pubDate>Sun, 13 Dec 2026 00:31:43 +0000</pubDate>
+      <itunes:duration>00:02:04</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://previously-in-hybrid-cloud.mythicpenny7.chatgpt.site/audio/2026-12-12.mp3" length="1493297" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>VMware plans the upgrade and rehearses recovery</title>
+      <link>https://previously-in-hybrid-cloud.mythicpenny7.chatgpt.site/episodes/2026-12-09/</link>
+      <description>December 8–9, 2026 coverage: Plan a VMware Cloud Foundation upgrade and rehearse a management-domain recovery. Backfill published December 12, 2026 Eastern. AI-generated narration. Transcript and sources: https://previously-in-hybrid-cloud.mythicpenny7.chatgpt.site/episodes/2026-12-09/</description>
+      <guid isPermaLink="true">https://previously-in-hybrid-cloud.mythicpenny7.chatgpt.site/episodes/2026-12-09/</guid>
+      <pubDate>Sun, 13 Dec 2026 01:04:06 +0000</pubDate>
+      <itunes:duration>00:01:05</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://previously-in-hybrid-cloud.mythicpenny7.chatgpt.site/audio/2026-12-09.mp3" length="391423" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>What HPE will keep inside a sovereign cloud</title>
+      <link>https://previously-in-hybrid-cloud.mythicpenny7.chatgpt.site/episodes/2026-12-02/</link>
+      <description>December 2, 2026 coverage: What HPE said was available, what it slated for 2027, and what to test at a disconnected site. Backfill published December 12, 2026 Eastern. AI-generated narration. Transcript and sources: https://previously-in-hybrid-cloud.mythicpenny7.chatgpt.site/episodes/2026-12-02/</description>
+      <guid isPermaLink="true">https://previously-in-hybrid-cloud.mythicpenny7.chatgpt.site/episodes/2026-12-02/</guid>
+      <pubDate>Sun, 13 Dec 2026 01:04:06 +0000</pubDate>
+      <itunes:duration>00:00:58</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://previously-in-hybrid-cloud.mythicpenny7.chatgpt.site/audio/2026-12-02.mp3" length="349567" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>SUSE tests a hybrid virtualization path</title>
+      <link>https://previously-in-hybrid-cloud.mythicpenny7.chatgpt.site/episodes/2026-12-01/</link>
+      <description>December 1, 2026 coverage: SUSE validates its virtualization platform on EC2 bare metal; start by testing one workload and its way back. Backfill published December 12, 2026 Eastern. AI-generated narration. Transcript and sources: https://previously-in-hybrid-cloud.mythicpenny7.chatgpt.site/episodes/2026-12-01/</description>
+      <guid isPermaLink="true">https://previously-in-hybrid-cloud.mythicpenny7.chatgpt.site/episodes/2026-12-01/</guid>
+      <pubDate>Sun, 13 Dec 2026 01:04:06 +0000</pubDate>
+      <itunes:duration>00:01:01</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://previously-in-hybrid-cloud.mythicpenny7.chatgpt.site/audio/2026-12-01.mp3" length="367583" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>
